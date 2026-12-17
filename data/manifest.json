@@ -1,0 +1,13 @@
+{
+ "v": 1,
+ "kdf": "PBKDF2-SHA256",
+ "iter": 600000,
+ "salt": "qT2ea840+qi6YRdAfZR0vQ==",
+ "iv": "iyFDiM73AbuXDAU+",
+ "bytes": 46474019,
+ "parts": [
+  "data/payload.0.bin",
+  "data/payload.1.bin"
+ ],
+ "built": "2026-12-17T19:06:28.806Z"
+}
